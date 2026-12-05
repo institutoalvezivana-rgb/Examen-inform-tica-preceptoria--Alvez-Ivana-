@@ -53,11 +53,21 @@ Sos preceptor/a de 2.º año B del turno mañana de la Escuela Secundaria "Tres 
 - **Qué acepté / qué corregí y por qué:** Corregí que sea de manera adecuada segun la estructura que se le pidio que lo realice 
 
 ## Prompt 3
-- **Herramienta:**
-- **Etapa:**
-- **Prompt:**
-- **Qué respondió (resumen):**
-- **Qué acepté / qué corregí y por qué:**
+- **Herramienta:** Gamma 
+- **Etapa:** 3
+- **Prompt:** Estructura obligatoria (6 láminas)
+Contexto: Caso: ausentismo en 2.º B – Escuela Secundaria "Tres Fronteras"
+(Escuela, curso y estudiantes ficticios.)
+Sos preceptor/a de 2.º año B del turno mañana de la Escuela Secundaria "Tres Fronteras". El curso tiene 28 estudiantes. En los primeros 20 días hábiles del bimestre, el equipo directivo detectó un aumento de las ausencias y de las llegadas tarde.
+1. Portada (curso, escuela, fecha de reunión)
+2. Por qué nos reunimos: situación general del curso
+3. Qué muestran los datos del curso en conjunto (con gráfico)
+4. Qué vamos a hacer desde la escuela
+5. Qué podemos hacer juntos con las familias
+6. Contactos y canales de comunicación
+- **Qué respondió (resumen):** Devolvio las diapositivas "Reunión de familias"
+- **Qué acepté / qué corregí y por qué:** corregi de que sea mas comprensible para el público 
 
 ## Reflexión final (3 líneas)
 Un dato o afirmación de la IA que tuve que verificar o corregir, y cómo lo hice:
+Al pedirle datos sobre un decreto educativo, la IA citó con seguridad un artículo y una cifra incorrecta. Para verificarlo, busqué el texto oficial en la web gubernamental y confirmé el error. Finalmente, corregí el dato con la fuente original y le pasé el texto real a la IA para que rehiciera el resumen.
